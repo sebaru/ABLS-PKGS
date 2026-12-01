@@ -20,16 +20,16 @@ Architecture: armhf
 Depends: libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, abls-libs, abls-agent-libs, adduser, gcc, libglib2.0-dev, libjson-glib-dev, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.36.0), libjson-glib-1.0-0 (>= 1.5.2)
 Priority: optional
 Section: devel
-Filename: pool/main/a/abls-agent-dls/abls-agent-dls_0.23_armhf.deb
-Size: 104700
-SHA512: eb30177d9dbccab28afc19109b390377367fc1bbb92abd5ac2459d50221f7b2ad53ff6acc0c72fc7f630a1646c829cc983633b4449d4ccc37323c452f1d42173
-SHA256: 0ca55724922548ed7f6d0398c536ded44e14b877ed0dea2bf45a09d9502fc041
-SHA1: 227d64994fa044b7579d43821672271d6a325731
-MD5sum: 0333a4d666a2006e70e0c33d44f213e9
+Filename: pool/main/a/abls-agent-dls/abls-agent-dls_0.24_armhf.deb
+Size: 104710
+SHA512: 688eafdd8ff25b79bc1c9030c2700a3fc953668d387bfe462d2fe0143a43fac35786b12e6a39c7d3b20a7579c09b69fe549dc76cc25eeb5438da624fabf35c63
+SHA256: 90e59469cea764d9ff306349db679223dcdde24f415c53389779902202eb7c82
+SHA1: f5d727b96246fb99098ba0c5531af8110856cc46
+MD5sum: 59767c5d6565d6cea93cf4db2ea01528
 Description: Abls Habitat DLS runtime
 Homepage: https://docs.abls-habitat.fr
 Maintainer: sebastien.lefevre@abls-habitat.fr
-Version: 0.23
+Version: 0.24
 Installed-Size: 367
 
 Package: abls-agent-gpiod
