@@ -9,7 +9,7 @@
     },
     {
       "name": "abls-agent-dls",
-      "version": "0.22",
+      "version": "0.23",
       "format": "deb",
       "architecture": "armhf",
       "distribution": "trixie"
@@ -30,14 +30,14 @@
     },
     {
       "name": "abls-agent-libs",
-      "version": "0.37",
+      "version": "0.38",
       "format": "deb",
       "architecture": "armhf",
       "distribution": "trixie"
     },
     {
       "name": "abls-agent-libs-dev",
-      "version": "0.37",
+      "version": "0.38",
       "format": "deb",
       "architecture": "armhf",
       "distribution": "trixie"
@@ -100,14 +100,14 @@
     },
     {
       "name": "abls-libs",
-      "version": "0.45",
+      "version": "0.46",
       "format": "deb",
       "architecture": "armhf",
       "distribution": "trixie"
     },
     {
       "name": "abls-libs-dev",
-      "version": "0.45",
+      "version": "0.46",
       "format": "deb",
       "architecture": "armhf",
       "distribution": "trixie"
@@ -128,14 +128,14 @@
     },
     {
       "name": "abls-agent-dls",
-      "version": "0.22-1",
+      "version": "0.23-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
     },
     {
       "name": "abls-agent-dls-debuginfo",
-      "version": "0.22-1",
+      "version": "0.23-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
@@ -170,21 +170,21 @@
     },
     {
       "name": "abls-agent-libs",
-      "version": "0.37-1",
+      "version": "0.38-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
     },
     {
       "name": "abls-agent-libs-debuginfo",
-      "version": "0.37-1",
+      "version": "0.38-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
     },
     {
       "name": "abls-agent-libs-devel",
-      "version": "0.37-1",
+      "version": "0.38-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
@@ -303,21 +303,21 @@
     },
     {
       "name": "abls-libs",
-      "version": "0.45-1",
+      "version": "0.46-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
     },
     {
       "name": "abls-libs-debuginfo",
-      "version": "0.45-1",
+      "version": "0.46-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
     },
     {
       "name": "abls-libs-devel",
-      "version": "0.45-1",
+      "version": "0.46-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
