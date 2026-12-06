@@ -241,32 +241,32 @@ Architecture: armhf
 Depends: libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libmosquitto1, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.66.0), libjson-glib-1.0-0 (>= 1.5.2), libmosquitto1 (>= 1.2), libuuid1 (>= 2.16)
 Priority: optional
 Section: devel
-Filename: pool/main/a/abls-libs/abls-libs_0.46_armhf.deb
-Size: 46392
-SHA512: d09ae688a32e4bd744ae4f1daa3ec74f1f6873603fc26e6a031985d372e0c1a856fb5d84e81cc86cbc3e769715a4af355d25f5d2078da521ee5cfe382c84067c
-SHA256: 29fefe0a8fd211deb8059ef919f2bbc370d4ab2a1536263f33e1399c98bbff96
-SHA1: 3128b7d2fdd5e8407af02f3797177979067923d6
-MD5sum: a01fc8f2e851c8b4598f1245b2f74f0e
+Filename: pool/main/a/abls-libs/abls-libs_0.47_armhf.deb
+Size: 46522
+SHA512: cf8ed7d4e8406679106a983b39a9f33dca56c894de2212f53ad1c6f38463fba4e12dd447abc0b1145c3ad9b72e2fef7f5b7708c4a80452fcefc1be6325b9967f
+SHA256: c8adfcf70761ff0cec5c26ba5d9c5d6eb51acd7f8615d64eb40402139a5c5eed
+SHA1: c12429e65b3d83dec3e201400a469a11f5d59733
+MD5sum: bc2042cd480a82930a7ded3788406feb
 Description: Abls Habitat shared logging library
 Homepage: https://docs.abls-habitat.fr
 Maintainer: sebastien.lefevre@abls-habitat.fr
-Version: 0.46
-Installed-Size: 419
+Version: 0.47
+Installed-Size: 420
 
 Package: abls-libs-dev
 Architecture: armhf
-Depends: abls-libs (= 0.46), libglib2.0-dev, libjson-glib-dev, libmosquitto-dev
+Depends: abls-libs (= 0.47), libglib2.0-dev, libjson-glib-dev, libmosquitto-dev
 Priority: optional
 Section: devel
-Filename: pool/main/a/abls-libs-dev/abls-libs-dev_0.46_armhf.deb
+Filename: pool/main/a/abls-libs-dev/abls-libs-dev_0.47_armhf.deb
 Size: 5548
-SHA512: 138dbb10a18d07cd17a4d7c6a427903700ffebdd3e1fd37965cad6fa2c3635ea7972ef694cc1f4a31e2fb2af5e9e10d7c6eaddc888c4b892768739c638eb1dfa
-SHA256: e3b1dcd7cf226f6bd38b4b3b53cb82c72ebe0569169205cd07935eb5ee9fba71
-SHA1: c29f96cea56fa0f47314ed032a059112e9388ce2
-MD5sum: deed0d5b163599d0a00214bfd8ef5530
+SHA512: 3ccf476ef640fc66ce1f09fc1c7c8796f6def8659e21cf5ae1e62646ed50fc1d8c6b3b82078f99dfe6b06d4b981daf0c0243687a0b8a4ae96a17da2a47f62032
+SHA256: fe3df95a4d52c9135a8fd3908dca0b0f930c9d3b67856c0c035cd18d313643b1
+SHA1: faa29c71a45af060c6bd65de458863b40da23e9f
+MD5sum: e4d726b98d2483748d28b114b30d461f
 Description: Abls Habitat shared logging library
 Homepage: https://docs.abls-habitat.fr
 Maintainer: sebastien.lefevre@abls-habitat.fr
-Version: 0.46
+Version: 0.47
 Installed-Size: 52
 

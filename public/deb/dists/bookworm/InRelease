@@ -5,7 +5,7 @@ Origin: ABLS
 Label: ABLS Debian Repository
 Suite: bookworm
 Codename: bookworm
-Date: Tue, 01 Dec 2026 10:20:03 UTC
+Date: Sun, 06 Dec 2026 16:06:45 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: ABLS Debian packages (bookworm)
@@ -51,17 +51,17 @@ SHA512:
  11f3d5f8adedb2500678693f49c97ff347f71a6957bf57a10d7a7073bfd542f8be0dfecac53eb0e768a0e484ad7c6b0c18a9c56155fe38f0dac3bed97b190ed0 142 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmsOn1MACgkQEmcf24cC
-XRvbyw//cpvbJAnm3kNOBmY1kcnsWa+yLkvj+4CKnH+vwlLvIGfcOS/sfVsNBjuG
-URO7zglJVYsay8DvP/gdGAnMr2pe+LzyrIxBrp1U6V75zsDsL3/C7LAUexvlGF8C
-xPrrSCG/9hoF7HoEi4AhtfmuMpSk1LS7a3vCgvTUJF4Cz3IAtUH1Z4AWahXDk6Tn
-QSKC+qVIjXvyKgtVo0VzCEatDm2RKmjslLbUYgo7oqHjMw60LuN3GAsLZd/hsnNe
-CtRFmO0YHM8F/RVFra2m50xtPeuXajrdoq4Hzz3WMjSmzMpgtZUTa0CZi5Y7oxkt
-dDsoYjjULu62bCfqF5tERxRS8744KkJT7uw578lWsT30o020KnjgcoMuLNQD518g
-ZFKCN3OjE1sv9KUeCGwzsDyKwcN2gx2EcbFjqnHyXsDmpGMLUOUI9JYHpQK5eYsV
-AnGGhDyiSdd/2ttMw5ScWdK3Us7AK0WVHig83ofPVpreCBJEsxPEAxB6ZLCZdxOQ
-VNQFC2lQzkdqo234eF3ERIxeyinjghxpCz+GXwXDmDXOQ8jRNE7GNIu2KnAFkiWh
-a7csh33gXIawacWRB3cpMlOiuUM1ntXKH7EiCl60Y1pxbigMQQzUBq/voQkYXBM8
-wBq83qKFNecFfoq0SkeCk6a/7Ne6BTt3D4GqVpbsdz+GdKUkiFQ=
-=uIdi
+iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmsViBUACgkQEmcf24cC
+XRslqw/+OThhc0iUMHFe31QxLU9x5nF8ZA2aN3hnAoAKep9T05nis/LMpBpllc3q
+h54LOwUY00Hb5be/YAXXJ7JFjLmJ3P2H7SnDUDsl0ngygwFGpXZh7M96M5ADywmI
+xohdmPd2h1NN+L3vB4YTzi4pRiV6hqceHTQci7m1I7V3mjNFjolip6pmdUkDhHpo
+m2qHGfWhA1ImoyNRseOkYyoWLHskuZpTRUHIxs10ArLnkIuRxvVRHAj3i0QO7bav
+LgDEthFtdYQhPa96RpcHnJs7rzhEE51Vwu0Em57QqDsXBLQmgNPBn/OsrUaTrn4P
+DSgiosUEuNSuUBwc60oxLxKanRxOOV+AS/6STlEQKlSQaMmfEyEN7bp7/8S12nLR
+KNBo8uhBl6enjhfNbnq68uxyl2n2pCFTmTuWyRediwZ8BzGiBgIa1Sn2/uBX+sjV
+p0bxN5peCqzCcH/tfiXsumkNJ2aKVQqUdSUxOk8+J+T9oSk0t5G2mApD7U1vrDYq
+ndPkipkPUVZPHKUDYVT1oDzOJqcfWWZqrwBkE9NpDuq4g5az4+9s5UzTs+zqBgh2
++hd05b49E1WvDAp4Tn85gdTXcFuK9N+AGyFNsw7LndIEWJ42AmflUrZgd2LJ65lP
+K1SAF2FTJeAeGy2sym0ykufJHsB0YSOlJY7SutsJ2lwiDGx55GI=
+=G1yo
 -----END PGP SIGNATURE-----
