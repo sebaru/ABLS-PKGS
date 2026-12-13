@@ -37,17 +37,17 @@ Architecture: armhf
 Depends: libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libgpiod3, abls-libs, abls-agent-libs, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.12.0), libgpiod3 (>= 2.1)
 Priority: optional
 Section: devel
-Filename: pool/main/a/abls-agent-gpiod/abls-agent-gpiod_0.4_armhf.deb
-Size: 12688
-SHA512: 1b506362d85a94684c5a09f53b074835ea45fa642f807c6645070ba437951a149475faf2c2d2676215be146cd4496f046d7bd1c3132e682a7a090238e9b92b6d
-SHA256: cc7437cb58f96cf7ccad9089deaf7d0ce0bed91beedbc8d2bbe56deee971922b
-SHA1: 23f8c843c83575128a2e902ae332921657e4fb04
-MD5sum: 48c9a5e33d928518e85452f373e80e0c
+Filename: pool/main/a/abls-agent-gpiod/abls-agent-gpiod_0.5_armhf.deb
+Size: 14468
+SHA512: 95a05138b3564875a751ceaa0816f1e84c6a44ce5a0da4a5731d8000adc64a484117651764935d930c3475d00432cd90a2ab075d3f06dc432125163b974d582e
+SHA256: 74bb411e74205283b40303d785de540d439bdd0d30ba3fda261e5ec85f8c3ae4
+SHA1: 98e3f03167305bb656ee64ea6d5d3bddc9cec8b5
+MD5sum: 2228e83fd258b2e49422e73ca651e983
 Description: Abls Habitat GPIOD runtime
 Homepage: https://docs.abls-habitat.fr
 Maintainer: sebastien.lefevre@abls-habitat.fr
-Version: 0.4
-Installed-Size: 100
+Version: 0.5
+Installed-Size: 102
 
 Package: abls-agent-imsg
 Architecture: armhf

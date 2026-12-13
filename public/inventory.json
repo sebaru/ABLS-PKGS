@@ -16,7 +16,7 @@
     },
     {
       "name": "abls-agent-gpiod",
-      "version": "0.4",
+      "version": "0.5",
       "format": "deb",
       "architecture": "armhf",
       "distribution": "trixie"
@@ -142,14 +142,14 @@
     },
     {
       "name": "abls-agent-gpiod",
-      "version": "0.4-1",
+      "version": "0.5-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
     },
     {
       "name": "abls-agent-gpiod-debuginfo",
-      "version": "0.4-1",
+      "version": "0.5-1",
       "format": "rpm",
       "architecture": "x86_64",
       "distribution": ""
