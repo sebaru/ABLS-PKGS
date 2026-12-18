@@ -5,7 +5,7 @@ Origin: ABLS
 Label: ABLS Debian Repository
 Suite: bookworm
 Codename: bookworm
-Date: Sun, 13 Dec 2026 14:37:24 UTC
+Date: Fri, 18 Dec 2026 09:58:17 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: ABLS Debian packages (bookworm)
@@ -51,17 +51,17 @@ SHA512:
  11f3d5f8adedb2500678693f49c97ff347f71a6957bf57a10d7a7073bfd542f8be0dfecac53eb0e768a0e484ad7c6b0c18a9c56155fe38f0dac3bed97b190ed0 142 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmseraQACgkQEmcf24cC
-XRtTew/+NOpX9hcyiBuiDr5W/dlYErgiyo0MGemTyLCJDSckTba23+06vuxh+iAM
-Kkn6h70urgrxsNdnRq20feQk34Hx4xkmLhvGMpZQxik6sC+/ootAi3yfcnBeXE9Y
-CGNFYH1AKa2rA8EQtZXZKuV7OU1qQ13gll7P1ebnaElt1eNjZSxBu44UmTiHQ6Yk
-f3EczKDiFCdxHRLoQtgfP3SU22JtjqUml/Rm8bk2xuzSYGCYy+3bxaRvqpCOGc1x
-LNMnTNo3VKJqQe/+fMF0kdYsidSdmUQxE0tm3fyGwGw8Vymro0RlY3Ue8dj+COgp
-ohflAUXsdQVk3nm/ILm0fobc5tbCQ8E4Xth5sfo6yFv4SD06EkCtpaflRSKN4ShW
-ATuPPLO/8qNyRQZHjLEZBrujIJSDvmPAfcS5wPMJbR4ma/YuBAufkG73kqofiqGx
-YwKudLZTfG6JQMSkEeuQkXb7CpnaO5J6HyIsuVOtrMKfL2rr6SqafwpE4e0b+jBB
-jGL2BkYvPfo5tGIRj+E41kISRX5xcEBn86T2LcWgixSQqNXGhiV60NavpOki+Ol6
-zeNV9IRfP7DCCmz0HQXL/lgZKls16ygBCwPVSIG+I6sUk3fhKFHO4UoVNuZ+qycQ
-keC/TO921ZFSiCJtqlbqdfUw6JenCVuvFuAqOj/xVAmp1en/t7w=
-=/dNV
+iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmslA7kACgkQEmcf24cC
+XRtawRAAm/lMti16A3LZ8dgGZx2iuqoVPtUlFSR//Gj9tRfD2WqYkODtN1oZFD3O
+15wlSPiuCWZU9JaVUgtplFTCyx0SWq//7dmdLU9YG2H3T/kXBYHZteuhCzf6acVb
+coIzY09shgcj8EdsxvfPeDcsFmQUYKaANzxxhKDWVIiakSDKS2926MGPob3J+ukk
+Foy69SrHSx+Neld+xtU07m8Ojmd59RLXtcNAhKquNUh2hdXUO66KKpZgk78owksH
+OoBNpvyvurAGwKly8S4SAe5Pau+rzuozuLYoitT00QbWB/LuoBup8TSTA8zVEVrW
+iAuNUfS9fzCF8/EZjWx0z1rbpH1PLhW1YHNKP+qVfUny/tQ/2XXKg4c9f1ZLVZwb
+1RepvFpaG3YpXC9us8Kz8qj6BkHlQ93oOA1+SrBJmQXA8/cMCkA/Z6OG/4YVEEP0
+5aymB0WcRcfJHT1UQKr6sZ79oaFuB3CtBFboZkm+Nd6wMHbay2HsWdWxi9Ec/n3K
+8qxHBw9PmIgRh2jMopPXyGHre7gT7wxnV5sdZnCgaqPdEMbVXNDnBfzuT1M4G0qy
+iTuwsm8MLrXyz/VLWua8NItmQIKSLKdmU/zSRROzJQWm7C2cood85SdQaip86p55
+AYHqj3cHEAz+2kMjimP1YEqqFRq9Gg8jUgzsKC9dhLpMEuQ1iec=
+=j4z6
 -----END PGP SIGNATURE-----
