@@ -5,7 +5,7 @@ Origin: ABLS
 Label: ABLS Debian Repository
 Suite: bookworm
 Codename: bookworm
-Date: Fri, 18 Dec 2026 09:58:17 UTC
+Date: Sun, 20 Dec 2026 07:11:12 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: ABLS Debian packages (bookworm)
@@ -51,17 +51,17 @@ SHA512:
  11f3d5f8adedb2500678693f49c97ff347f71a6957bf57a10d7a7073bfd542f8be0dfecac53eb0e768a0e484ad7c6b0c18a9c56155fe38f0dac3bed97b190ed0 142 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmslA7kACgkQEmcf24cC
-XRtawRAAm/lMti16A3LZ8dgGZx2iuqoVPtUlFSR//Gj9tRfD2WqYkODtN1oZFD3O
-15wlSPiuCWZU9JaVUgtplFTCyx0SWq//7dmdLU9YG2H3T/kXBYHZteuhCzf6acVb
-coIzY09shgcj8EdsxvfPeDcsFmQUYKaANzxxhKDWVIiakSDKS2926MGPob3J+ukk
-Foy69SrHSx+Neld+xtU07m8Ojmd59RLXtcNAhKquNUh2hdXUO66KKpZgk78owksH
-OoBNpvyvurAGwKly8S4SAe5Pau+rzuozuLYoitT00QbWB/LuoBup8TSTA8zVEVrW
-iAuNUfS9fzCF8/EZjWx0z1rbpH1PLhW1YHNKP+qVfUny/tQ/2XXKg4c9f1ZLVZwb
-1RepvFpaG3YpXC9us8Kz8qj6BkHlQ93oOA1+SrBJmQXA8/cMCkA/Z6OG/4YVEEP0
-5aymB0WcRcfJHT1UQKr6sZ79oaFuB3CtBFboZkm+Nd6wMHbay2HsWdWxi9Ec/n3K
-8qxHBw9PmIgRh2jMopPXyGHre7gT7wxnV5sdZnCgaqPdEMbVXNDnBfzuT1M4G0qy
-iTuwsm8MLrXyz/VLWua8NItmQIKSLKdmU/zSRROzJQWm7C2cood85SdQaip86p55
-AYHqj3cHEAz+2kMjimP1YEqqFRq9Gg8jUgzsKC9dhLpMEuQ1iec=
-=j4z6
+iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmsnf5AACgkQEmcf24cC
+XRsFeA/7BiVVxiO6ZOwdPtq9GITpxgnpQqws9Spioo9JSwWLhebvllSZSs+wxUmX
+WPdyzDdi7U9ZcXFWbPtqdav+xKrlupOAbvkxXXAMa/7tvK9MhT+Ijduu/eg1FoeW
+AnWjnlVpx4fOH0Tl11ZfLFpEVYoUPgb2CTeERkIdGd404uZ94ypm1GWTrnrvt2+J
+VDPafcH66xJHx2E2NwR+vEvmBp/83fKFLgY0I/9njLhqL8vqgGKAJHJg40cFiCdj
+5+F+D4wKEtT1tGNi9I1kFynpVmPburp35VM8/ojjkD58Ys0rGb62ype6FZIkmzGC
+vvp4JDR+rZt9IKk2ZbUtb+Y4zkzVZm46SdQbzagHPXWEjhlPv82n4B4fRwtqBZqI
+EwMqt2mRiX2y9DjL4P24QiKawxRMovqbrsK4nJgz3kUvZ4Zi1qPm/L5ktu3xuOnV
+zXliZDTOUHdVaMzwigxQW8otQgyzZVCpl+g8cIC2LUbEQoTxBH1Qwo2kSBBlNOz8
+5cA6lK7ZHfrQQyou/efh4VAXzRVJYwvzBrzKzgFPHxNuI4YpyJ9dR4hNUUeo+zex
+i2kaWGTAeb+h64zdOl8U1GDiJJRBlnFnpNdBKYbvG1lqtX1LHH2BcRtLlZ+qar6O
+8pMQgt0Bnaq4OLe7RK8UnAdt4xs2B5VHVHLPCZqxR17nxOcT50U=
+=f46A
 -----END PGP SIGNATURE-----
