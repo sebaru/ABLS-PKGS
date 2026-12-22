@@ -20,16 +20,16 @@ Architecture: armhf
 Depends: libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, abls-libs, abls-agent-libs, adduser, gcc, libglib2.0-dev, libjson-glib-dev, libc6 (>= 2.34), libglib2.0-0t64 (>= 2.36.0), libjson-glib-1.0-0 (>= 1.5.2)
 Priority: optional
 Section: devel
-Filename: pool/main/a/abls-agent-dls/abls-agent-dls_0.26_armhf.deb
-Size: 107602
-SHA512: d3411a65540fdd11b804c740535b96bba561ae86c5dd9e5a24b1d206f03d3418ab86a9848526c63b66cedb07be0d428888bb3dd98b168f1a37ddd5679c576aa7
-SHA256: c455fcbf97c39843df21621e2f621b08ec46a0d194acda3cd4f90c687f777a4d
-SHA1: f3851faa276bc5fc165f7317b6926d2504427cdd
-MD5sum: c0912cc5638cdbcac7d84898d10bbacf
+Filename: pool/main/a/abls-agent-dls/abls-agent-dls_0.27_armhf.deb
+Size: 107514
+SHA512: 829e7d98f1d5dd89decd4fd854ce5c014de940ebc5b99924ff3bf3183f248d4410e18b65cfbd5f67ff5473ecdca563075978e10ee6aa18397996ce5eb7139c3c
+SHA256: cd92923d4ad8a8fb27fcafbb84b71ab40acda8db9b2db2ec4df8f1c3cdf10af5
+SHA1: 6edacfe44b5ac3d1068fe2b7e425524ca9477e39
+MD5sum: 5693082c66ff9db3de2c971ce7d05be6
 Description: Abls Habitat DLS runtime
 Homepage: https://docs.abls-habitat.fr
 Maintainer: sebastien.lefevre@abls-habitat.fr
-Version: 0.26
+Version: 0.27
 Installed-Size: 374
 
 Package: abls-agent-gpiod
@@ -71,16 +71,16 @@ Architecture: armhf
 Depends: libglib2.0-0t64 | libglib2.0-0, libjson-glib-1.0-0, libcurl4t64 | libcurl4, abls-libs, libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libglib2.0-0t64 (>= 2.32.0)
 Priority: optional
 Section: devel
-Filename: pool/main/a/abls-agent-libs/abls-agent-libs_0.38_armhf.deb
-Size: 51440
-SHA512: 82b315a511e65aba37e0553b225576812efe514be0afd4b45727bca43f21580a8ecf26e1f75211fb6d6c3f7558a3dd2825bc8e4a52d97cee0a9db4eeb793e1bc
-SHA256: 06e43b7cb2266db3a8c5c8701ce533331bcb8fc8774197b66bce367de4db8232
-SHA1: dfe7d703db60ad517a9f5810014fd35c06c7b343
-MD5sum: e5fde410d23c210521613be8df6db35a
+Filename: pool/main/a/abls-agent-libs/abls-agent-libs_0.39_armhf.deb
+Size: 51496
+SHA512: 27db607f5f4b49168ef194fe350bffd826215ee8a9e7f496866ef550ec29ecb727caa161c54144923a6b142966fa9ba0b99337731f1f04209aaec53a55b027a1
+SHA256: e768cafe77e8a0ba092cf5644575a651cdc68f56492d14595c385c441f7a1624
+SHA1: 97a68d1c97780d9e45019746c6b5b4898a4668bd
+MD5sum: a9924c9bfaa201378911e40dede31d8b
 Description: Abls Habitat reusable satellite lifecycle library
 Homepage: https://docs.abls-habitat.fr
 Maintainer: sebastien.lefevre@abls-habitat.fr
-Version: 0.38
+Version: 0.39
 Installed-Size: 449
 
 Package: abls-agent-libs-dev
@@ -88,16 +88,16 @@ Architecture: armhf
 Depends: abls-agent-libs, libglib2.0-dev, libjson-glib-dev, libcurl4-openssl-dev, abls-libs-dev
 Priority: optional
 Section: devel
-Filename: pool/main/a/abls-agent-libs-dev/abls-agent-libs-dev_0.38_armhf.deb
+Filename: pool/main/a/abls-agent-libs-dev/abls-agent-libs-dev_0.39_armhf.deb
 Size: 3662
-SHA512: 46a8081d429977cae83879e5ba979d7a86e0de844de99931ba902e8fa28d3caaf07ccebb5edd14e16e5613d0c3477efe892f9658ccd47eeb6d9d3800a7d7a512
-SHA256: 1ec8382cad88b68df32e3f81e9d211e2485aedbabbf91e19264fd383854e5a6e
-SHA1: 2d245bd8622b1b2b8188efe8369bae112106f5bf
-MD5sum: 4212bb808cfe80b9d006c8e49a7942c3
+SHA512: 067a7a4ed0f42983fdd34a15426c5378f3d1a6dfaf3038d7d7d03f7ad907f3bfff5ac67b4c5b4e048dc8db4e2db7bbf6ff0d60d2eec09a33a929f51a9035377a
+SHA256: f7833ba6b714027ea12b06f87904ebec6c566e240290d7ce05ffb5386929bc05
+SHA1: 9cfd6b3ddc48c1521dbcdb50f46d17466ddcbc0a
+MD5sum: 14bc8cb672be99416e599fe7a4a81371
 Description: Abls Habitat reusable satellite lifecycle library
 Homepage: https://docs.abls-habitat.fr
 Maintainer: sebastien.lefevre@abls-habitat.fr
-Version: 0.38
+Version: 0.39
 Installed-Size: 42
 
 Package: abls-agent-meteo

@@ -5,7 +5,7 @@ Origin: ABLS
 Label: ABLS Debian Repository
 Suite: bookworm
 Codename: bookworm
-Date: Sun, 20 Dec 2026 17:29:35 UTC
+Date: Tue, 22 Dec 2026 20:38:21 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: ABLS Debian packages (bookworm)
@@ -51,17 +51,17 @@ SHA512:
  11f3d5f8adedb2500678693f49c97ff347f71a6957bf57a10d7a7073bfd542f8be0dfecac53eb0e768a0e484ad7c6b0c18a9c56155fe38f0dac3bed97b190ed0 142 main/binary-armhf/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmsoEH8ACgkQEmcf24cC
-XRu9lA/9HhnkUWmLQ5NVvFXSIL3fHuhnDpejzgxNsUWroIlbLgdI8usSlQ+3zDLp
-uNbTkkynVbAWyIWK1nIMamEkKQt0Yrvuz2qq8hciDf0Ptrp214YOxyq37yXBFgtP
-6DRpahs9ICDnvx92d1uw2Y15jtycLD7Tl9LDd56Zyz+C+GeAwzgECIGUXC+snDh0
-Jn8O8DEcJ9jSE8pHTEMnoKLXLfpjZLmB0QOtffQFqswwD9uLTGukdM8RC0IPEvok
-/2m0VpXSzuebK+Xus03OGrKsVx3RXzBv4sd10LiQnPj0k/+qLEG8uqhu2BEFqxk8
-wbjK7JTIXZ8zIPhUCzsFjYB0lcdNLpT5ThQbXZr/g5uI7kHkHYJqXtBXG4E52Sws
-CNMSUrMo6bjrqEMOYqM4IXByTQOYfItiuxUHz8IH0zW47K3q/uTxIh/6aLCP+TJN
-miJ4i2zQczK58nxlKgtMUfk9ssaLl+MBqx6VIdo6lRk/rDnGPXysYorUSzCFO/nx
-rxfkRGUsNnHT4Keg+dKUKdZutbTesFkhcVMnfQ+lznJde1OlnaskjCRXRWNLfPAh
-h5ZOgBuXWqhpM/dHGXwQAuRNPWsDi8ZgmF/Hq5vzHxwuQ/4Vl1uNepasftrD3ZGy
-sgbSuRM+eBvBx0Mwm4lZztkRliZlBHKwDkYmA9Kknamn7NPyI4M=
-=P8qi
+iQIzBAEBCgAdFiEEbIbywRMFVUphoiIVEmcf24cCXRsFAmsq370ACgkQEmcf24cC
+XRtvhQ//QOMsA9lVh+RuITpNJLBs/oDBedoruX3RnW5uE2bvUJDVYS8POMCbgo+u
+9InCWA40aBq8sRREXsrt8LKN5gkeuL0q+FAUGPdBciCg6lsWP3UAvgJ5yAX8CR72
+l5vp8fmaFq4ZNjF+v1kiUEddPR5nXxdjMsU0J2ahYm1Fr13fsJqN4jQVf3Db8xJD
+lcMCWB38pjbUiC6D47cONcyF4OcFC9LR8WvQnK6+6uxpIJIeeqvnQ+MLxUmLYqJs
+yMU8X/D2Unv1RTsXiGgpRGJkt4Ci0h5LPmlsjdSmphF8APmUXrOVnma1oeLTQbHu
+Ehg2WbIqhRWG5wTJ/6M6Am5fldjiijhgvsO5bZIs/Rpw1zy7F2/0hBfzQusDvizv
+bdUISK7EvDn0RVu2joYd3jyuvzTnkDfzoZnH+TmEwd5OSZR2urQtm7kcFnzceV50
+gL2qVF0tdvuHqrBhSWI8JbhZA6OlnNDGk9FToz7vW7Fv7NnT+YRnBCoJerIwjO3y
+0D1YPKcVXopueW/cLrK8PBzRYkUnWjqQcygIDuU1ha75Ad3LFPjpQZVV5kqH91iy
+uz4yVs/f/I/2RAwgNZahiKE1Z2dLu42XyO90XMAahmiNP+ygNRrmWAGFi+UVDHhn
+8tendMfGxlrx0nFYD01q92YoNUKMmDES7fqjspbewWdKo3rnjLk=
+=z11y
 -----END PGP SIGNATURE-----

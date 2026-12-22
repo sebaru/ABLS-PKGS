@@ -2,7 +2,7 @@ Origin: ABLS
 Label: ABLS Debian Repository
 Suite: trixie
 Codename: trixie
-Date: Sun, 20 Dec 2026 17:29:35 UTC
+Date: Tue, 22 Dec 2026 20:38:21 UTC
 Architectures: amd64 arm64 armhf
 Components: main
 Description: ABLS Debian packages (trixie)
@@ -13,8 +13,8 @@ MD5Sum:
  d41d8cd98f00b204e9800998ecf8427e 0 main/binary-arm64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 main/binary-arm64/Packages.gz
  6c675d96457deae33a09a7c52fe6b724 138 main/binary-arm64/Release
- d42feeecf6bcec2bd3f6a4c1f6e2fa1c 12686 main/binary-armhf/Packages
- 3b13104c923850c19865063092d403b3 3691 main/binary-armhf/Packages.gz
+ 5e5e30517a8fe8d47a3f99215a4e5ded 12686 main/binary-armhf/Packages
+ 7da9308d9a1162254a06542d373bfd86 3691 main/binary-armhf/Packages.gz
  e6a83cf8668da13848fa85a04cee7b28 138 main/binary-armhf/Release
 SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-amd64/Packages
@@ -23,8 +23,8 @@ SHA1:
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/binary-arm64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/binary-arm64/Packages.gz
  9088c60f3b3fe964109fc32fbf97b70b80e47294 138 main/binary-arm64/Release
- 741e3cdb2beb462992b5e89a65bb53c364e27f6a 12686 main/binary-armhf/Packages
- 19b2379aaefbaaf54504a6a47ebede7bb2df25ca 3691 main/binary-armhf/Packages.gz
+ 553ba9e3464c963a821e25f0a140d8690da5b3df 12686 main/binary-armhf/Packages
+ e50eb39fafbf8ec2973fd56d1c8bbd92f31576ae 3691 main/binary-armhf/Packages.gz
  687f3bbd49b1deebc252287c7a741c97191be356 138 main/binary-armhf/Release
 SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-amd64/Packages
@@ -33,8 +33,8 @@ SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-arm64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/binary-arm64/Packages.gz
  c6805a8b5eb131da3a71503bd014df57944fece8a2bf63f25daf17d090836002 138 main/binary-arm64/Release
- 1761dac1b39559f8449238f95886c3a5f8fc3191c7e5bbf9552c1fe9cd7551ab 12686 main/binary-armhf/Packages
- 22a62648895873c35aad6067e87255b5458864295e965718313e9275c86b937b 3691 main/binary-armhf/Packages.gz
+ 9f76929f2b6123d30333d58d0b6a386f1f9776417b52ac6eba794d82f30d924a 12686 main/binary-armhf/Packages
+ a99c04019f3d4968666a60cbf0d583fcffacbdd67aa8cc486bd2b1d77a77ccf8 3691 main/binary-armhf/Packages.gz
  cb7baf96fda71f9cabd56196efc10c9a26da419e1bf089013245a2b90fbc9dce 138 main/binary-armhf/Release
 SHA512:
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e 0 main/binary-amd64/Packages
@@ -43,6 +43,6 @@ SHA512:
  cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e 0 main/binary-arm64/Packages
  7e8e93f4a89ce7fae011403e14a1d53544c6e6f6b6010d61129dc27937806d2b03802610d7999eab33a4c36b0f9e001d9d76001b8354087634c1aa9c740c536f 20 main/binary-arm64/Packages.gz
  ef400e9b365e4cc99633b3ecacb2c66e7d8d6c93f9f5995b54bbd047568ba4a51f9f25050966f27252b9fedb542364094dba36f6cd5f4c3b37c19cf7d8b5fa4d 138 main/binary-arm64/Release
- fac7f58fbb9556b66ecd257f9b4c16ec8f230f9aaf839403037f1ec8ce1be3df99da9bc64a0d1f3ee508e75979f6efe2dddb3f9d9c5bae3f0d1ec4244ffdb9d9 12686 main/binary-armhf/Packages
- 42c89f67bf7cbfc0271f4dbdb7a9aca3d94bb274907deec0aab4cc18b9bdbf8213a19fe26452c84779319d68d78bd9845b0afb62163ad9c9afcba0d6d64b2e22 3691 main/binary-armhf/Packages.gz
+ 8c5719461981e221f2b9452d2339fb4de3f434693eca05fd43346f4211af0232d493bdf947636a608cef65fec801a830cd7ec808d817b15182569d5c65d6e94c 12686 main/binary-armhf/Packages
+ 9c409be9cfcef782dcfaa1089854a572ae821489da0a47ff1d91813704068155382253b35f9758525eb519a56f935ceaf2daebe809d4014238d7d9727c1af430 3691 main/binary-armhf/Packages.gz
  7f0aa3cf74497e3d58e428c451b0cdc21939a969ab2b1e376a2e9fb144ae655aecbf113cc3e399ebd40b1d5d5ebde5a23f7e2fc175fa763f08701834fe933f2b 138 main/binary-armhf/Release
